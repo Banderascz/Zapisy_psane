@@ -1,2 +1,0 @@
-Klient - Sever
-Peer - Peer
